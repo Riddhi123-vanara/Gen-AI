@@ -1,0 +1,285 @@
+{
+  "papers": {
+    "http://arxiv.org/abs/2512.15716v1": {
+      "title": "Spatia: Video Generation with Updatable Spatial Memory",
+      "authors": [
+        "Jinjing Zhao",
+        "Fangyun Wei",
+        "Zhening Liu",
+        "Hongyang Zhang",
+        "Chang Xu",
+        "Yan Lu"
+      ],
+      "abstract": "Existing video generation models struggle to maintain long-term spatial and temporal consistency due to the dense, high-dimensional nature of video signals. To overcome this limitation, we propose Spatia, a spatial memory-aware video generation framework that explicitly preserves a 3D scene point cloud as persistent spatial memory. Spatia iteratively generates video clips conditioned on this spatial memory and continuously updates it through visual SLAM. This dynamic-static disentanglement design enhances spatial consistency throughout the generation process while preserving the model's ability to produce realistic dynamic entities. Furthermore, Spatia enables applications such as explicit camera control and 3D-aware interactive editing, providing a geometrically grounded framework for scalable, memory-driven video generation.",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "published": "2025-12-17T18:59:59+00:00",
+      "updated": "2025-12-17T18:59:59+00:00",
+      "primary_category": "cs.CV",
+      "doi": null,
+      "journal_ref": null,
+      "pdf_path": "test_arxiv_papers/papers/2512.15716v1.pdf",
+      "entry_id": "http://arxiv.org/abs/2512.15716v1",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2512.15716v1",
+        "abs": "http://arxiv.org/abs/2512.15716v1",
+        "html": "https://arxiv.org/abs/2512.15716v1"
+      }
+    },
+    "http://arxiv.org/abs/2512.15712v1": {
+      "title": "Predictive Concept Decoders: Training Scalable End-to-End Interpretability Assistants",
+      "authors": [
+        "Vincent Huang",
+        "Dami Choi",
+        "Daniel D. Johnson",
+        "Sarah Schwettmann",
+        "Jacob Steinhardt"
+      ],
+      "abstract": "Interpreting the internal activations of neural networks can produce more faithful explanations of their behavior, but is difficult due to the complex structure of activation space. Existing approaches to scalable interpretability use hand-designed agents that make and test hypotheses about how internal activations relate to external behavior. We propose to instead turn this task into an end-to-end training objective, by training interpretability assistants to accurately predict model behavior from activations through a communication bottleneck. Specifically, an encoder compresses activations to a sparse list of concepts, and a decoder reads this list and answers a natural language question about the model. We show how to pretrain this assistant on large unstructured data, then finetune it to answer questions. The resulting architecture, which we call a Predictive Concept Decoder, enjoys favorable scaling properties: the auto-interp score of the bottleneck concepts improves with data, as does the performance on downstream applications. Specifically, PCDs can detect jailbreaks, secret hints, and implanted latent concepts, and are able to accurately surface latent user attributes.",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2025-12-17T18:59:48+00:00",
+      "updated": "2025-12-17T18:59:48+00:00",
+      "primary_category": "cs.AI",
+      "doi": null,
+      "journal_ref": null,
+      "pdf_path": "test_arxiv_papers/papers/2512.15712v1.pdf",
+      "entry_id": "http://arxiv.org/abs/2512.15712v1",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2512.15712v1",
+        "abs": "http://arxiv.org/abs/2512.15712v1",
+        "html": "https://arxiv.org/abs/2512.15712v1"
+      }
+    },
+    "http://arxiv.org/abs/2512.15710v1": {
+      "title": "Artism: AI-Driven Dual-Engine System for Art Generation and Critique",
+      "authors": [
+        "Shuai Liu",
+        "Yiqing Tian",
+        "Yang Chen",
+        "Mar Canet Sola"
+      ],
+      "abstract": "This paper proposes a dual-engine AI architectural method designed to address the complex problem of exploring potential trajectories in the evolution of art. We present two interconnected components: AIDA (an artificial artist social network) and the Ismism Machine, a system for critical analysis. The core innovation lies in leveraging deep learning and multi-agent collaboration to enable multidimensional simulations of art historical developments and conceptual innovation patterns. The framework explores a shift from traditional unidirectional critique toward an intelligent, interactive mode of reflexive practice. We are currently applying this method in experimental studies on contemporary art concepts. This study introduces a general methodology based on AI-driven critical loops, offering new possibilities for computational analysis of art.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2025-12-17T18:58:42+00:00",
+      "updated": "2025-12-17T18:58:42+00:00",
+      "primary_category": "cs.AI",
+      "doi": null,
+      "journal_ref": null,
+      "pdf_path": "test_arxiv_papers/papers/2512.15710v1.pdf",
+      "entry_id": "http://arxiv.org/abs/2512.15710v1",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2512.15710v1",
+        "abs": "http://arxiv.org/abs/2512.15710v1",
+        "html": "https://arxiv.org/abs/2512.15710v1"
+      }
+    },
+    "http://arxiv.org/abs/2512.15692v1": {
+      "title": "mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs",
+      "authors": [
+        "Jonas Pai",
+        "Liam Achenbach",
+        "Victoriano Montesinos",
+        "Benedek Forrai",
+        "Oier Mees",
+        "Elvis Nava"
+      ],
+      "abstract": "Prevailing Vision-Language-Action Models (VLAs) for robotic manipulation are built upon vision-language backbones pretrained on large-scale, but disconnected static web data. As a result, despite improved semantic generalization, the policy must implicitly infer complex physical dynamics and temporal dependencies solely from robot trajectories. This reliance creates an unsustainable data burden, necessitating continuous, large-scale expert data collection to compensate for the lack of innate physical understanding. We contend that while vision-language pretraining effectively captures semantic priors, it remains blind to physical causality. A more effective paradigm leverages video to jointly capture semantics and visual dynamics during pretraining, thereby isolating the remaining task of low-level control. To this end, we introduce \\model, a novel Video-Action Model (VAM) that pairs a pretrained Internet-scale video model with a flow matching-based action decoder conditioned on its latent representations. The decoder serves as an Inverse Dynamics Model (IDM), generating low-level robot actions from the latent representation of video-space action plans. Our extensive evaluation shows that our approach achieves state-of-the-art performance on simulated and real-world robotic manipulation tasks, improving sample efficiency by 10x and convergence speed by 2x compared to traditional VLA architectures.",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published": "2025-12-17T18:47:31+00:00",
+      "updated": "2025-12-17T18:47:31+00:00",
+      "primary_category": "cs.RO",
+      "doi": null,
+      "journal_ref": null,
+      "pdf_path": "test_arxiv_papers/papers/2512.15692v1.pdf",
+      "entry_id": "http://arxiv.org/abs/2512.15692v1",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2512.15692v1",
+        "abs": "http://arxiv.org/abs/2512.15692v1",
+        "html": "https://arxiv.org/abs/2512.15692v1"
+      }
+    },
+    "http://arxiv.org/abs/2512.15688v1": {
+      "title": "BashArena: A Control Setting for Highly Privileged AI Agents",
+      "authors": [
+        "Adam Kaufman",
+        "James Lucassen",
+        "Tyler Tracy",
+        "Cody Rushing",
+        "Aryan Bhatt"
+      ],
+      "abstract": "Future AI agents might run autonomously with elevated privileges. If these agents are misaligned, they might abuse these privileges to cause serious damage. The field of AI control develops techniques that make it harder for misaligned AIs to cause such damage, while preserving their usefulness. We introduce BashArena, a setting for studying AI control techniques in security-critical environments. BashArena contains 637 Linux system administration and infrastructure engineering tasks in complex, realistic environments, along with four sabotage objectives (execute malware, exfiltrate secrets, escalate privileges, and disable firewall) for a red team to target. We evaluate multiple frontier LLMs on their ability to complete tasks, perform sabotage undetected, and detect sabotage attempts. Claude Sonnet 4.5 successfully executes sabotage while evading monitoring by GPT-4.1 mini 26% of the time, at 4% trajectory-wise FPR. Our findings provide a baseline for designing more effective control protocols in BashArena. We release the dataset as a ControlArena setting and share our task generation pipeline.",
+      "categories": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "published": "2025-12-17T18:45:25+00:00",
+      "updated": "2025-12-17T18:45:25+00:00",
+      "primary_category": "cs.CR",
+      "doi": null,
+      "journal_ref": null,
+      "pdf_path": "test_arxiv_papers/papers/2512.15688v1.pdf",
+      "entry_id": "http://arxiv.org/abs/2512.15688v1",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2512.15688v1",
+        "abs": "http://arxiv.org/abs/2512.15688v1",
+        "html": "https://arxiv.org/abs/2512.15688v1"
+      }
+    },
+    "http://arxiv.org/abs/2512.15687v1": {
+      "title": "Can LLMs Guide Their Own Exploration? Gradient-Guided Reinforcement Learning for LLM Reasoning",
+      "authors": [
+        "Zhenwen Liang",
+        "Sidi Lu",
+        "Wenhao Yu",
+        "Kishan Panaganti",
+        "Yujun Zhou",
+        "Haitao Mi",
+        "Dong Yu"
+      ],
+      "abstract": "Reinforcement learning has become essential for strengthening the reasoning abilities of large language models, yet current exploration mechanisms remain fundamentally misaligned with how these models actually learn. Entropy bonuses and external semantic comparators encourage surface level variation but offer no guarantee that sampled trajectories differ in the update directions that shape optimization. We propose G2RL, a gradient guided reinforcement learning framework in which exploration is driven not by external heuristics but by the model own first order update geometry. For each response, G2RL constructs a sequence level feature from the model final layer sensitivity, obtainable at negligible cost from a standard forward pass, and measures how each trajectory would reshape the policy by comparing these features within a sampled group. Trajectories that introduce novel gradient directions receive a bounded multiplicative reward scaler, while redundant or off manifold updates are deemphasized, yielding a self referential exploration signal that is naturally aligned with PPO style stability and KL control. Across math and general reasoning benchmarks (MATH500, AMC, AIME24, AIME25, GPQA, MMLUpro) on Qwen3 base 1.7B and 4B models, G2RL consistently improves pass@1, maj@16, and pass@k over entropy based GRPO and external embedding methods. Analyzing the induced geometry, we find that G2RL expands exploration into substantially more orthogonal and often opposing gradient directions while maintaining semantic coherence, revealing that a policy own update space provides a far more faithful and effective basis for guiding exploration in large language model reinforcement learning.",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "published": "2025-12-17T18:44:45+00:00",
+      "updated": "2025-12-17T18:44:45+00:00",
+      "primary_category": "cs.LG",
+      "doi": null,
+      "journal_ref": null,
+      "pdf_path": "test_arxiv_papers/papers/2512.15687v1.pdf",
+      "entry_id": "http://arxiv.org/abs/2512.15687v1",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2512.15687v1",
+        "abs": "http://arxiv.org/abs/2512.15687v1",
+        "html": "https://arxiv.org/abs/2512.15687v1"
+      }
+    },
+    "http://arxiv.org/abs/2512.15674v1": {
+      "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
+      "authors": [
+        "Adam Karvonen",
+        "James Chua",
+        "Cl\u00e9ment Dumas",
+        "Kit Fraser-Taliente",
+        "Subhash Kantamneni",
+        "Julian Minder",
+        "Euan Ong",
+        "Arnab Sen Sharma",
+        "Daniel Wen",
+        "Owain Evans",
+        "Samuel Marks"
+      ],
+      "abstract": "Large language model (LLM) activations are notoriously difficult to understand, with most existing techniques using complex, specialized methods for interpreting them. Recent work has proposed a simpler approach known as LatentQA: training LLMs to directly accept LLM activations as inputs and answer arbitrary questions about them in natural language. However, prior work has focused on narrow task settings for both training and evaluation. In this paper, we instead take a generalist perspective. We evaluate LatentQA-trained models, which we call Activation Oracles (AOs), in far out-of-distribution settings and examine how performance scales with training data diversity. We find that AOs can recover information fine-tuned into a model (e.g., biographical knowledge or malign propensities) that does not appear in the input text, despite never being trained with activations from a fine-tuned model. Our main evaluations are four downstream tasks where we can compare to prior white- and black-box techniques. We find that even narrowly-trained LatentQA models can generalize well, and that adding additional training datasets (such as classification tasks and a self-supervised context prediction task) yields consistent further improvements. Overall, our best AOs match or exceed prior white-box baselines on all four tasks and are the best method on 3 out of 4. These results suggest that diversified training to answer natural-language queries imparts a general capability to verbalize information about LLM activations.",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2025-12-17T18:26:28+00:00",
+      "updated": "2025-12-17T18:26:28+00:00",
+      "primary_category": "cs.CL",
+      "doi": null,
+      "journal_ref": null,
+      "pdf_path": "test_arxiv_papers/papers/2512.15674v1.pdf",
+      "entry_id": "http://arxiv.org/abs/2512.15674v1",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2512.15674v1",
+        "abs": "http://arxiv.org/abs/2512.15674v1",
+        "html": "https://arxiv.org/abs/2512.15674v1"
+      }
+    },
+    "http://arxiv.org/abs/2512.15663v1": {
+      "title": "Explaining the Reasoning of Large Language Models Using Attribution Graphs",
+      "authors": [
+        "Chase Walker",
+        "Rickard Ewetz"
+      ],
+      "abstract": "Large language models (LLMs) exhibit remarkable capabilities, yet their reasoning remains opaque, raising safety and trust concerns. Attribution methods, which assign credit to input features, have proven effective for explaining the decision making of computer vision models. From these, context attributions have emerged as a promising approach for explaining the behavior of autoregressive LLMs. However, current context attributions produce incomplete explanations by directly relating generated tokens to the prompt, discarding inter-generational influence in the process. To overcome these shortcomings, we introduce the Context Attribution via Graph Explanations (CAGE) framework. CAGE introduces an attribution graph: a directed graph that quantifies how each generation is influenced by both the prompt and all prior generations. The graph is constructed to preserve two properties-causality and row stochasticity. The attribution graph allows context attributions to be computed by marginalizing intermediate contributions along paths in the graph. Across multiple models, datasets, metrics, and methods, CAGE improves context attribution faithfulness, achieving average gains of up to 40%.",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "published": "2025-12-17T18:15:26+00:00",
+      "updated": "2025-12-17T18:15:26+00:00",
+      "primary_category": "cs.AI",
+      "doi": null,
+      "journal_ref": null,
+      "pdf_path": "test_arxiv_papers/papers/2512.15663v1.pdf",
+      "entry_id": "http://arxiv.org/abs/2512.15663v1",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2512.15663v1",
+        "abs": "http://arxiv.org/abs/2512.15663v1",
+        "html": "https://arxiv.org/abs/2512.15663v1"
+      }
+    },
+    "http://arxiv.org/abs/2512.15662v1": {
+      "title": "Stepwise Think-Critique: A Unified Framework for Robust and Interpretable LLM Reasoning",
+      "authors": [
+        "Jiaqi Xu",
+        "Cuiling Lan",
+        "Xuejin Chen",
+        "Yan LU"
+      ],
+      "abstract": "Human beings solve complex problems through critical thinking, where reasoning and evaluation are intertwined to converge toward correct solutions. However, most existing large language models (LLMs) decouple reasoning from verification: they either generate reasoning without explicit self-checking or rely on external verifiers to detect errors post hoc. The former lacks immediate feedback, while the latter increases system complexity and hinders synchronized learning. Motivated by human critical thinking, we propose Stepwise Think-Critique (STC), a unified framework that interleaves reasoning and self-critique at each step within a single model. STC is trained with a hybrid reinforcement learning objective combining reasoning rewards and critique-consistency rewards to jointly optimize reasoning quality and self-evaluation. Experiments on mathematical reasoning benchmarks show that STC demonstrates strong critic-thinking capabilities and produces more interpretable reasoning traces, representing a step toward LLMs with built-in critical thinking.",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2025-12-17T18:15:17+00:00",
+      "updated": "2025-12-17T18:15:17+00:00",
+      "primary_category": "cs.AI",
+      "doi": null,
+      "journal_ref": null,
+      "pdf_path": "test_arxiv_papers/papers/2512.15662v1.pdf",
+      "entry_id": "http://arxiv.org/abs/2512.15662v1",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2512.15662v1",
+        "abs": "http://arxiv.org/abs/2512.15662v1",
+        "html": "https://arxiv.org/abs/2512.15662v1"
+      }
+    },
+    "http://arxiv.org/abs/2512.15658v1": {
+      "title": "PPSEBM: An Energy-Based Model with Progressive Parameter Selection for Continual Learning",
+      "authors": [
+        "Xiaodi Li",
+        "Dingcheng Li",
+        "Rujun Gao",
+        "Mahmoud Zamani",
+        "Feng Mi",
+        "Latifur Khan"
+      ],
+      "abstract": "Continual learning remains a fundamental challenge in machine learning, requiring models to learn from a stream of tasks without forgetting previously acquired knowledge. A major obstacle in this setting is catastrophic forgetting, where performance on earlier tasks degrades as new tasks are learned. In this paper, we introduce PPSEBM, a novel framework that integrates an Energy-Based Model (EBM) with Progressive Parameter Selection (PPS) to effectively address catastrophic forgetting in continual learning for natural language processing tasks. In PPSEBM, progressive parameter selection allocates distinct, task-specific parameters for each new task, while the EBM generates representative pseudo-samples from prior tasks. These generated samples actively inform and guide the parameter selection process, enhancing the model's ability to retain past knowledge while adapting to new tasks. Experimental results on diverse NLP benchmarks demonstrate that PPSEBM outperforms state-of-the-art continual learning methods, offering a promising and robust solution to mitigate catastrophic forgetting.",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2025-12-17T18:11:29+00:00",
+      "updated": "2025-12-17T18:11:29+00:00",
+      "primary_category": "cs.CL",
+      "doi": null,
+      "journal_ref": null,
+      "pdf_path": "test_arxiv_papers/papers/2512.15658v1.pdf",
+      "entry_id": "http://arxiv.org/abs/2512.15658v1",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2512.15658v1",
+        "abs": "http://arxiv.org/abs/2512.15658v1",
+        "html": "https://arxiv.org/abs/2512.15658v1"
+      }
+    }
+  },
+  "last_updated": "2025-12-18T11:56:00.355285",
+  "total_papers": 10
+}
